@@ -23,7 +23,14 @@ authors:
 #    given-names: Pengdi
 #    affiliation: "College of Design and Engineering, National University of Singapore"
 version: "1.0.0"
-# Set this to the day the GitHub release is published.
+doi: "10.5281/zenodo.25234995"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25234995"
+    description: "Version 1.0.0, archived at Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.25234994"
+    description: "All versions, archived at Zenodo"
 date-released: "2026-12-15"
 license: MIT
 repository-code: "https://github.com/City-Syntax/FutureWeather.sg"

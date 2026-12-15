@@ -6,6 +6,10 @@ serves, and the workflow that produced them. Maintained by the
 
 **Website: https://city-syntax.github.io/FutureWeather.sg/**
 
+**Archive of this repository:** Zenodo, https://doi.org/10.5281/zenodo.25234994 (all
+versions; version 1.0.0 is https://doi.org/10.5281/zenodo.25234995). The citation
+metadata are in [`CITATION.cff`](CITATION.cff).
+
 The dataset holds EnergyPlus weather (EPW) files for the 332 subzones of
 Singapore (Master Plan 2019 boundaries) under seven climate scenarios:
 1995-2014, and 2040-2059 and 2080-2099 under SSP1-2.6, SSP2-4.5 and SSP5-8.5.
