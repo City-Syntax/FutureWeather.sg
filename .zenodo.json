@@ -1,0 +1,43 @@
+{
+  "title": "FutureWeather.sg: localized weather files for Singapore subzones, online viewer and downscaling workflow",
+  "upload_type": "software",
+  "description": "<p>Repository of Future weather.sg (https://city-syntax.github.io/FutureWeather.sg/), City Syntax Lab, National University of Singapore. It holds (1) the online viewer of the localized EnergyPlus weather (EPW) files of the 332 subzones of Singapore under seven climate scenarios (1995-2014; 2040-2059 and 2080-2099 under SSP1-2.6, SSP2-4.5 and SSP5-8.5), (2) the 2324 weather files the viewer serves, one zip per file, identical to version 5 of the dataset at figshare (https://doi.org/10.6084/m9.figshare.35005411), (3) the hourly output of the urban canopy model UT&amp;C for the 274 downscaled subzones (16 series per subzone and scenario), and (4) the Python and MATLAB downscaling workflow. The UT&amp;C source code is not included.</p><p>The code is released under the MIT License. The weather files, the canyon-model output, the figures and the data summaries are provided under CC BY 4.0. The climate forcing comes from Singapore's Third National Climate Change Study (V3) of the Centre for Climate Research Singapore, National Environment Agency, shared under the Singapore Open Data Licence version 1.0.</p>",
+  "creators": [
+    {
+      "name": "Zhang, Shuyang",
+      "affiliation": "College of Design and Engineering, National University of Singapore"
+    },
+    {
+      "name": "Ang, Yu Qian",
+      "affiliation": "College of Design and Engineering, National University of Singapore"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "urban building energy modeling",
+    "weather data",
+    "downscaling",
+    "urban canopy model",
+    "anthropogenic heat",
+    "EnergyPlus weather file",
+    "climate projection",
+    "Singapore"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.35005411",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.25036130",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://city-syntax.github.io/FutureWeather.sg/",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata from this file. If you use the weather files, please also cite the dataset (https://doi.org/10.6084/m9.figshare.35005411)."
+type: software
+title: "FutureWeather.sg: localized weather files for Singapore subzones, online viewer and downscaling workflow"
+abstract: >-
+  Online viewer of the localized EnergyPlus weather (EPW) files of the 332
+  subzones of Singapore under seven climate scenarios (1995-2014; 2040-2059
+  and 2080-2099 under SSP1-2.6, SSP2-4.5 and SSP5-8.5), the 2324 weather files
+  it serves, the hourly output of the urban canopy model for the 274 downscaled
+  subzones, and the Python and MATLAB workflow that produced the files.
+authors:
+  - family-names: Zhang
+    given-names: Shuyang
+    affiliation: "College of Design and Engineering, National University of Singapore"
+  - family-names: Ang
+    given-names: Yu Qian
+    affiliation: "College of Design and Engineering, National University of Singapore"
+# To list the other authors of the manuscript, remove the "#" of the lines below.
+#  - family-names: Chen
+#    given-names: Taihan
+#    affiliation: "College of Design and Engineering, National University of Singapore"
+#  - family-names: Lyu
+#    given-names: Pengdi
+#    affiliation: "College of Design and Engineering, National University of Singapore"
+version: "1.0.0"
+# Set this to the day the GitHub release is published.
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/City-Syntax/FutureWeather.sg"
+url: "https://city-syntax.github.io/FutureWeather.sg/"
+keywords:
+  - urban building energy modeling
+  - weather data
+  - downscaling
+  - urban canopy model
+  - anthropogenic heat
+  - EnergyPlus weather file
+  - climate projection
+  - Singapore
