@@ -1,0 +1,53 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribution / packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & caches
+*.log
+*.cache
+.mypy_cache/
+.pytest_cache/
+
+# Pipeline run artefacts — regenerated per run
+outputs/
+matlab_bridge/
+Module/
+Forcing_epw/
+
+# Large E+ intermediate outputs (regenerable)
+eplus_runs/
+
+# UT&C source code is obtained from its authors (README, "Third-party code: UT&C")
+# and is not tracked, nor are the files Step 3 derives from it or MATLAB outputs.
+# Only the NUS example files written by this workflow are kept.
+UTC_Model/*
+!UTC_Model/README.md
+!UTC_Model/Run_NATIONAL_UNIVERSITY_OF_S_PORE_y2040_ssp126.m
+!UTC_Model/+data_functions/
+UTC_Model/+data_functions/*
+!UTC_Model/+data_functions/UEHMForcingData_SG.m
+!UTC_Model/+data_functions/UEHMForcingData_SG_NATIONAL_UNIVERSITY_OF_S_PORE.m
+!UTC_Model/+data_functions/ViewFactor_SG_NATIONAL_UNIVERSITY_OF_S_PORE.mat
+!UTC_Model/+data_functions/forcing_SG_NATIONAL_UNIVERSITY_OF_S_PORE_y2040_ssp126.mat
