@@ -25,7 +25,7 @@ the website).
 | `docs/data/` | summaries read by the map and the charts; `mss_raw/` holds fields of the 2-km grid | 25 MB |
 | `data/npz16/` | full canyon-model output: 16 hourly series for 274 subzones x 7 scenarios | 720 MB |
 | `workflow/` | the downscaling workflow (Python and MATLAB) | 1 MB |
-| `tools/` | `build_site_data.py`, which derives `docs/epw` and `docs/npz16` | |
+| `tools/` | `build_site_data.py`, which derives `docs/epw` and `docs/npz16`; `fetch_utc.py`, which fetches the UT&C source for the workflow | |
 
 Cloning downloads about 1.6 GB. To get only the weather files, use the website
 or the figshare record below.
@@ -83,8 +83,20 @@ https://github.com/Shawnzhang7829/Localized-weather-Data-Downscaling-Workflow
 at commit `a0a9d80` (release v1.0.0 is archived at
 https://doi.org/10.5281/zenodo.25036131). See
 [`workflow/README.md`](workflow/README.md) for the four steps, the
-anthropogenic heat module and how to run the NUS example. The UT&C source code
-is not included; the README explains where to obtain it.
+anthropogenic heat module and how to run the NUS example.
+
+The UT&C source code is third-party code and is not included. Fetch it from
+its authors' repository (https://github.com/NaikaMeili/UTC_ModelCode) with
+
+```
+python tools/fetch_utc.py
+```
+
+which downloads the commit the published weather files were produced with
+(`b7c4c06`, 28 June 2024) and copies the contents of its `UTC_Model/` folder
+into `workflow/UTC_Model/` without overwriting a file of this repository. The
+fetched code stays under the terms of its authors and is kept out of version
+control by `workflow/.gitignore`.
 
 ## Where the parts come from
 
